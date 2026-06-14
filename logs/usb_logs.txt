@@ -1,0 +1,528 @@
+[2026-05-21 22:14:26] [BLOCKED / UNAUTHORIZED] USB Composite Device
+[2026-05-21 22:14:26] [BLOCKED / UNAUTHORIZED] USB Root Hub (USB 3.0)
+[2026-05-21 22:14:26] [BLOCKED / UNAUTHORIZED] USB Composite Device
+[2026-05-21 22:14:26] [BLOCKED / UNAUTHORIZED] USB Composite Device
+[2026-05-21 22:14:26] [BLOCKED / UNAUTHORIZED] USB Root Hub (USB 3.0)
+[2026-05-21 22:14:26] [BLOCKED / UNAUTHORIZED] USB Root Hub (USB 3.0)
+[2026-05-21 22:14:26] [BLOCKED / UNAUTHORIZED] USB Root Hub (USB 3.0)
+[2026-05-21 22:14:26] [BLOCKED / UNAUTHORIZED] USB Root Hub (USB 3.0)
+[2026-05-21 22:29:40] [BLOCKED / UNAUTHORIZED] USB Composite Device
+[2026-05-21 22:29:40] [BLOCKED / UNAUTHORIZED] USB Root Hub (USB 3.0)
+[2026-05-21 22:29:40] [BLOCKED / UNAUTHORIZED] USB Composite Device
+[2026-05-21 22:29:40] [BLOCKED / UNAUTHORIZED] USB Composite Device
+[2026-05-21 22:29:40] [BLOCKED / UNAUTHORIZED] USB Root Hub (USB 3.0)
+[2026-05-21 22:29:40] [BLOCKED / UNAUTHORIZED] USB Root Hub (USB 3.0)
+[2026-05-21 22:29:40] [BLOCKED / UNAUTHORIZED] USB Root Hub (USB 3.0)
+[2026-05-21 22:29:40] [BLOCKED / UNAUTHORIZED] USB Root Hub (USB 3.0)
+[2026-05-21 22:32:29] [AUTHORIZED] USB Mass Storage Device
+[2026-05-21 22:32:30] [AUTHORIZED] USB Mass Storage Device
+[2026-05-21 22:32:32] [FILE TRANSFER DETECTED] New folder
+[2026-05-21 22:32:32] [FILE TRANSFER DETECTED] gta
+[2026-05-21 22:32:32] [FILE TRANSFER DETECTED] jj
+[2026-05-21 22:32:32] [FILE TRANSFER DETECTED] software
+[2026-05-21 22:32:32] [FILE TRANSFER DETECTED] 0218(1).mp4
+[2026-05-21 22:32:32] [FILE TRANSFER DETECTED] Complete Introduction of Dark&Deep Web (2024) - @Hackers_Asylum On Telegram
+[2026-05-21 22:32:32] [FILE TRANSFER DETECTED] Parrot-home-6.2_amd64.iso
+[2026-05-21 22:32:32] [FILE TRANSFER DETECTED] System Volume Information
+[2026-05-21 22:32:32] [FILE TRANSFER DETECTED] C0349.MP4
+[2026-05-21 22:32:32] [FILE TRANSFER DETECTED] video
+[2026-05-21 22:32:32] [FILE TRANSFER DETECTED] C0348.MP4
+[2026-05-21 22:32:32] [FILE TRANSFER DETECTED] DCSC CLASS.mp4
+[2026-05-21 22:32:32] [FILE TRANSFER DETECTED] Autorun.inf.mal
+[2026-05-21 22:49:05] [AUTHORIZED] USB Mass Storage Device
+[2026-05-21 22:49:05] [BLOCKED / UNAUTHORIZED] USB Composite Device
+[2026-05-21 22:49:05] [BLOCKED / UNAUTHORIZED] USB Root Hub (USB 3.0)
+[2026-05-21 22:49:05] [BLOCKED / UNAUTHORIZED] USB Composite Device
+[2026-05-21 22:49:05] [BLOCKED / UNAUTHORIZED] USB Composite Device
+[2026-05-21 22:49:05] [BLOCKED / UNAUTHORIZED] USB Root Hub (USB 3.0)
+[2026-05-21 22:49:05] [BLOCKED / UNAUTHORIZED] USB Root Hub (USB 3.0)
+[2026-05-21 22:49:05] [BLOCKED / UNAUTHORIZED] USB Root Hub (USB 3.0)
+[2026-05-21 22:49:05] [BLOCKED / UNAUTHORIZED] USB Root Hub (USB 3.0)
+[2026-05-21 22:59:54] [REMOVED] USB Mass Storage Device
+[2026-05-21 22:59:54] [REMOVED] USB Mass Storage Device
+[2026-05-21 22:59:54] [REMOVED] USB Mass Storage Device
+[2026-06-14 22:43:39] [CONNECTED] Name=USB Composite Device | DeviceID=USB\VID_0489&PID_E0CD\000000000 | PNP_ID=USB\VID_0489&PID_E0CD\000000000
+[2026-06-14 22:43:39] [BLOCKED / UNAUTHORIZED] Name=USB Composite Device | DeviceID=USB\VID_0489&PID_E0CD\000000000
+[2026-06-14 22:43:39] [CONNECTED] Name=USB Root Hub (USB 3.0) | DeviceID=USB\ROOT_HUB30\5&274596ED&0&0 | PNP_ID=USB\ROOT_HUB30\5&274596ED&0&0
+[2026-06-14 22:43:39] [BLOCKED / UNAUTHORIZED] Name=USB Root Hub (USB 3.0) | DeviceID=USB\ROOT_HUB30\5&274596ED&0&0
+[2026-06-14 22:43:39] [CONNECTED] Name=USB Composite Device | DeviceID=USB\VID_174F&PID_246D\0001 | PNP_ID=USB\VID_174F&PID_246D\0001
+[2026-06-14 22:43:39] [BLOCKED / UNAUTHORIZED] Name=USB Composite Device | DeviceID=USB\VID_174F&PID_246D\0001
+[2026-06-14 22:43:39] [CONNECTED] Name=USB Composite Device | DeviceID=USB\VID_0E6A&PID_02C0\6&1790878C&0&1 | PNP_ID=USB\VID_0E6A&PID_02C0\6&1790878C&0&1
+[2026-06-14 22:43:39] [BLOCKED / UNAUTHORIZED] Name=USB Composite Device | DeviceID=USB\VID_0E6A&PID_02C0\6&1790878C&0&1
+[2026-06-14 22:43:39] [CONNECTED] Name=USB Root Hub (USB 3.0) | DeviceID=USB\ROOT_HUB30\5&CBFAA74&0&0 | PNP_ID=USB\ROOT_HUB30\5&CBFAA74&0&0
+[2026-06-14 22:43:39] [BLOCKED / UNAUTHORIZED] Name=USB Root Hub (USB 3.0) | DeviceID=USB\ROOT_HUB30\5&CBFAA74&0&0
+[2026-06-14 22:43:39] [CONNECTED] Name=USB Root Hub (USB 3.0) | DeviceID=USB\ROOT_HUB30\5&506793B&0&0 | PNP_ID=USB\ROOT_HUB30\5&506793B&0&0
+[2026-06-14 22:43:39] [BLOCKED / UNAUTHORIZED] Name=USB Root Hub (USB 3.0) | DeviceID=USB\ROOT_HUB30\5&506793B&0&0
+[2026-06-14 22:43:39] [CONNECTED] Name=USB Root Hub (USB 3.0) | DeviceID=USB\ROOT_HUB30\5&1F0F8FC0&0&0 | PNP_ID=USB\ROOT_HUB30\5&1F0F8FC0&0&0
+[2026-06-14 22:43:39] [BLOCKED / UNAUTHORIZED] Name=USB Root Hub (USB 3.0) | DeviceID=USB\ROOT_HUB30\5&1F0F8FC0&0&0
+[2026-06-14 22:43:39] [CONNECTED] Name=USB Root Hub (USB 3.0) | DeviceID=USB\ROOT_HUB30\5&16ADF141&0&0 | PNP_ID=USB\ROOT_HUB30\5&16ADF141&0&0
+[2026-06-14 22:43:39] [BLOCKED / UNAUTHORIZED] Name=USB Root Hub (USB 3.0) | DeviceID=USB\ROOT_HUB30\5&16ADF141&0&0
+[2026-06-14 22:46:18] [CONNECTED] Name=USB Mass Storage Device | DeviceID=USB\VID_0781&PID_5581\0101D38DDEE0405E585ACE5E57B041A8D4A4AA1D1A24E5467115A67F60CF9CAC9918000000000000000000005F6B88AEFF0D1200815581071F2F4D9A | PNP_ID=USB\VID_0781&PID_5581\0101D38DDEE0405E585ACE5E57B041A8D4A4AA1D1A24E5467115A67F60CF9CAC9918000000000000000000005F6B88AEFF0D1200815581071F2F4D9A
+[2026-06-14 22:46:18] [AUTHORIZED] Name=USB Mass Storage Device | DeviceID=USB\VID_0781&PID_5581\0101D38DDEE0405E585ACE5E57B041A8D4A4AA1D1A24E5467115A67F60CF9CAC9918000000000000000000005F6B88AEFF0D1200815581071F2F4D9A
+[2026-06-14 22:46:24] [REMOVED] USB Mass Storage Device
+[2026-06-14 22:48:46] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:48:51] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:48:56] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:49:01] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:49:06] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:49:11] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:49:16] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:49:21] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:49:26] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:49:31] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:49:36] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:49:41] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:49:46] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:49:51] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:49:56] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:50:01] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:50:06] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:50:11] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:50:16] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:50:21] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:50:26] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:50:31] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:50:36] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:50:41] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:50:46] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:50:51] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:50:56] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:51:01] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:51:06] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:51:11] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:51:16] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:51:21] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:51:26] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:51:31] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:51:36] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:51:41] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:51:46] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:51:51] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:51:56] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:52:01] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:52:06] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:52:11] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:52:16] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:52:21] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:52:26] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:52:31] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:52:36] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:52:41] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:52:46] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:52:51] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:52:56] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:53:01] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:53:06] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:53:11] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:53:16] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:53:21] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:53:26] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:53:31] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:53:36] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:53:41] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:53:46] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:53:51] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:53:56] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:54:02] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:54:07] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:54:12] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:54:17] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:54:22] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:54:27] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:54:32] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:54:37] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:54:42] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:54:47] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:54:52] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:54:57] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:55:02] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:55:07] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:55:12] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:55:17] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:55:22] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:55:27] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:55:32] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:55:37] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:55:42] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:55:47] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:55:52] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:55:57] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:56:02] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:56:07] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:56:12] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:56:17] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:56:22] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:56:27] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:56:32] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:56:37] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:56:42] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:56:47] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:56:52] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:56:57] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:57:02] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:57:07] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:57:12] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:57:17] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:57:22] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:57:27] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:57:32] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:57:37] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:57:42] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:57:47] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:57:52] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:57:57] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:58:02] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:58:07] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:58:12] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:58:17] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:58:22] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:58:27] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:58:32] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:58:37] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:58:42] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:58:47] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:58:52] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:58:57] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:59:02] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:59:07] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:59:12] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:59:17] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:59:22] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:59:27] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:59:32] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:59:37] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:59:42] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:59:47] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:59:52] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 22:59:57] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:00:02] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:00:07] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:00:12] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:00:17] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:00:22] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:00:27] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:00:32] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:00:37] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:00:42] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:00:47] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:00:52] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:00:57] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:01:02] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:01:07] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:01:12] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:01:17] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:01:22] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:01:27] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:01:32] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:01:37] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:01:42] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:01:47] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:01:52] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:01:57] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:02:02] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:02:07] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:02:12] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:02:17] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:02:22] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:02:27] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:02:32] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:02:37] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:02:42] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:02:47] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:02:52] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:02:57] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:03:02] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:03:07] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:03:12] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:03:17] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:03:22] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:03:27] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:03:32] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:03:37] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:03:42] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:03:47] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:03:52] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:03:57] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:04:02] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:04:07] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:04:12] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:04:17] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:04:22] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:04:27] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:04:32] [ERROR] [WinError 3] The system cannot find the path specified: 'E:\\'
+[2026-06-14 23:04:49] [FILE CREATED] usb_logs.txt
+[2026-06-14 23:04:54] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:04:59] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:05:04] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:05:09] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:05:14] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:05:19] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:05:24] [FILE CREATED] New Text Document.txt
+[2026-06-14 23:05:24] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:05:29] [FILE CREATED] demo.txt
+[2026-06-14 23:05:29] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:05:29] [FILE DELETED] New Text Document.txt
+[2026-06-14 23:05:34] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:05:39] [FILE MODIFIED] demo.txt
+[2026-06-14 23:05:39] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:05:44] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:05:49] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:05:49] [FILE DELETED] demo.txt
+[2026-06-14 23:05:54] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:05:59] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:06:04] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:06:09] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:06:14] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:06:19] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:06:24] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:06:29] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:06:34] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:06:39] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:06:44] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:06:49] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:06:54] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:06:59] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:07:04] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:07:09] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:07:14] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:07:19] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:07:24] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:07:29] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:07:34] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:07:39] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:07:44] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:07:49] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:07:54] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:07:59] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:08:04] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:08:09] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:08:14] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:08:19] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:08:24] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:08:29] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:08:34] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:08:39] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:08:44] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:08:49] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:08:54] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:08:59] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:09:04] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:09:09] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:09:14] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:09:19] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:09:24] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:09:29] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:09:34] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:09:39] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:09:44] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:09:49] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:09:54] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:09:59] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:10:04] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:10:09] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:10:14] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:10:19] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:10:24] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:10:29] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:10:34] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:10:39] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:10:44] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:10:49] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:10:54] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:10:59] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:11:04] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:11:09] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:11:14] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:11:19] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:11:24] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:11:29] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:11:34] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:11:39] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:11:44] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:11:49] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:11:54] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:11:59] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:12:04] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:12:09] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:12:14] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:12:19] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:12:24] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:12:29] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:12:34] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:12:39] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:12:44] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:12:49] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:12:54] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:12:59] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:13:04] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:13:09] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:13:14] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:13:19] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:13:24] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:13:29] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:13:34] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:13:39] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:13:44] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:13:49] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:13:54] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:13:59] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:14:04] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:14:09] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:14:14] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:14:19] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:14:24] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:14:29] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:14:34] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:14:39] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:14:44] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:14:49] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:14:54] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:14:59] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:15:04] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:15:09] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:15:14] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:15:19] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:15:24] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:15:29] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:15:34] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:15:39] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:15:44] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:15:49] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:15:54] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:15:59] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:16:04] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:16:09] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:16:14] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:16:19] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:16:24] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:16:29] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:16:34] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:16:39] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:16:44] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:16:49] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:16:54] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:16:59] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:17:04] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:17:09] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:17:14] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:17:19] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:17:24] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:17:29] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:17:34] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:17:39] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:17:44] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:17:49] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:17:54] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:17:59] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:18:04] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:18:09] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:18:14] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:18:19] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:18:24] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:18:29] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:18:34] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:18:39] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:18:44] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:18:49] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:18:54] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:18:59] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:19:04] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:19:09] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:19:14] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:19:19] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:19:24] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:19:29] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:19:34] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:19:39] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:19:44] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:19:49] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:19:54] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:19:59] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:20:04] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:20:09] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:20:14] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:20:19] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:20:24] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:20:29] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:20:34] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:20:39] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:20:44] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:20:49] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:20:54] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:20:59] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:21:04] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:21:09] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:21:14] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:21:19] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:21:24] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:21:29] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:21:34] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:21:39] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:21:44] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:21:49] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:21:54] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:21:59] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:22:04] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:22:09] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:22:14] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:22:19] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:22:24] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:22:29] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:22:34] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:22:39] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:22:44] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:22:49] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:22:54] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:22:59] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:23:04] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:23:09] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:23:14] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:23:19] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:23:24] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:23:29] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:23:34] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:23:39] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:23:44] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:23:49] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:23:54] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:23:59] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:24:04] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:24:09] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:24:14] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:24:19] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:24:24] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:24:29] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:24:35] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:24:40] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:24:45] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:24:50] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:24:55] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:25:00] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:25:05] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:25:10] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:25:15] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:25:20] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:25:25] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:25:30] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:25:35] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:25:40] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:25:45] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:25:50] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:25:55] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:26:00] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:26:05] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:26:10] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:26:15] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:26:20] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:26:25] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:26:30] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:26:35] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:26:40] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:26:45] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:26:50] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:26:55] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:27:00] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:27:05] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:27:10] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:27:15] [FILE MODIFIED] usb_logs.txt
+[2026-06-14 23:27:20] [FILE MODIFIED] usb_logs.txt
